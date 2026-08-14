@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GadgetariaH — Gadgeturi utile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Gadgetaria<span>H</span></a>
+    <nav>
+      <a href="#produse">Produse</a>
+      <a href="#despre">Despre</a>
+      <a href="#contact">Contact</a>
+      <button id="cartBtn">🛒 Coș <b id="count">0</b></button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="tag">GADGETARIAH</p>
+      <h1>Gadgeturi utile.<br><em>Prețuri bune.</em></h1>
+      <p class="lead">Descoperă produse practice și interesante pentru telefon, birou, mașină și viața de zi cu zi.</p>
+      <a class="btn" href="#produse">Vezi produsele</a>
+    </div>
+    <div class="hero-box">
+      <div class="big">⚡</div>
+      <h3>GadgetariaH</h3>
+      <p>Magazin online în construcție — produsele tale vor apărea aici.</p>
+    </div>
+  </div>
+</section>
+
+<section id="produse" class="section wrap">
+  <p class="tag">COLECȚIA NOASTRĂ</p>
+  <h2>Produse</h2>
+  <div id="products" class="products"></div>
+</section>
+
+<section id="despre" class="section gray">
+  <div class="wrap narrow">
+    <p class="tag">DESPRE NOI</p>
+    <h2>GadgetariaH</h2>
+    <p>Un magazin online pentru gadgeturi și produse practice. Aceasta este prima versiune a magazinului tău. Putem schimba produsele, imaginile, prețurile, culorile și textele.</p>
+  </div>
+</section>
+
+<section id="contact" class="section wrap narrow">
+  <p class="tag">CONTACT</p>
+  <h2>Contact</h2>
+  <div class="contact">
+    <p><b>Email:</b> completează aici</p>
+    <p><b>Telefon:</b> completează aici</p>
+  </div>
+</section>
+
+<aside id="cart" class="cart">
+  <div class="cart-head"><h2>Coșul tău</h2><button id="close">✕</button></div>
+  <div id="items"></div>
+  <div class="cart-bottom">
+    <div class="total"><b>Total</b><b id="total">0,00 lei</b></div>
+    <button id="order" class="btn full">Continuă comanda</button>
+  </div>
+</aside>
+<div id="shade"></div>
+<script src="script.js"></script>
+</body>
+</html>
